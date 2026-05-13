@@ -15,6 +15,7 @@ def preprocess_text(query):
     query = query.split()
     query = [word for word in query if word not in stopwords]
     query = [stemmer.stem(w) for w in query]
+
     return query
 
 def create_stemmer():
